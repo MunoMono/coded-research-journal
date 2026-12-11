@@ -569,6 +569,27 @@
     },
     {
       "id": "conversation:My friction research group interests and objectives"
+    },
+    {
+      "id": "conversation:Gary Johnstone oral history interview"
+    },
+    {
+      "id": "conversation:Biennale site visit for signage and wayfinding"
+    },
+    {
+      "id": "machine learning:Letterpress induction course with Ian Gabb"
+    },
+    {
+      "id": "graphic design:Biennale social media campaign goes live"
+    },
+    {
+      "id": "conversation:Confirmation of D&AD sponsorship"
+    },
+    {
+      "id": "machine learning:LLM dead end (again)"
+    },
+    {
+      "id": "archival research:Ingestion of DDR archive materials from the V&A"
     }
   ],
   "links": [
@@ -641,7 +662,7 @@
     {
       "source": "documenting",
       "target": "clarification",
-      "value": 21,
+      "value": 22,
       "events": [
         {
           "id": "Y1-J002",
@@ -955,6 +976,21 @@
           "tags": "oral histories, archival integration, interview transcription, audio recording, primary evidence",
           "source_type": "archival research",
           "source_label": "Oral histories first wave progress",
+          "practice_action": "documenting",
+          "outcome_type": "clarification"
+        },
+        {
+          "id": "Y1-J120",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "reflexivity",
+          "medium": "text",
+          "affect": "reflective",
+          "reflexive_note": "Ripped through uploading 170 documents to the content management system I have built. Took two days flat out, but it works. Flipping good having built it from scratch. A welcome counterpoint from bloody machine learning pain.",
+          "evidence_link": "ddrarchive.org, admin.ddrarchive.org",
+          "tags": "DDR, archival ingestion, V&A, digital infrastructure, archival preservation",
+          "source_type": "archival research",
+          "source_label": "Ingestion of DDR archive materials from the V&A",
           "practice_action": "documenting",
           "outcome_type": "clarification"
         }
@@ -2192,7 +2228,7 @@
     {
       "source": "testing",
       "target": "dead end",
-      "value": 4,
+      "value": 5,
       "events": [
         {
           "id": "Y1-J010",
@@ -2253,6 +2289,21 @@
           "source_label": "Small language model test for note summarisation",
           "practice_action": "testing",
           "outcome_type": "dead end"
+        },
+        {
+          "id": "Y1-J119",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "machine learning",
+          "medium": "code",
+          "affect": "frustrated",
+          "reflexive_note": "Bloody awful. This is turning out to be the biggest pain point of the PhD. I just can't get the LLM's to respond with EBSA (evidentually bounded scholarly articulation). Pain!",
+          "evidence_link": "Runpod expenditure, hours of my life wasted",
+          "tags": "LLM, EBSA, model evaluation, methodological impasse, computational experimentation",
+          "source_type": "machine learning",
+          "source_label": "LLM dead end (again)",
+          "practice_action": "testing",
+          "outcome_type": "dead end"
         }
       ]
     },
@@ -2303,7 +2354,7 @@
     {
       "source": "documenting",
       "target": "insight",
-      "value": 10,
+      "value": 11,
       "events": [
         {
           "id": "Y1-J012",
@@ -2452,6 +2503,21 @@
           "tags": "oral history; Max Henrion; interview methodology; audio documentation; technical preparation",
           "source_type": "conversation",
           "source_label": "Max Henrion oral history interview",
+          "practice_action": "documenting",
+          "outcome_type": "insight"
+        },
+        {
+          "id": "Y1-J114",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "archive",
+          "medium": "conversation",
+          "affect": "excited",
+          "reflexive_note": "Most enjoyable oral history conversation with Gary. I am somewhat envious of his free thinking, free spirit recollections of doing his masters at the RCA in the early 80s. His generation went on to hugely influence my undergraduate and early career years.",
+          "evidence_link": "Oral history audio recording",
+          "tags": "oral history, RCA, design education, generational influence, personal testimony",
+          "source_type": "conversation",
+          "source_label": "Gary Johnstone oral history interview",
           "practice_action": "documenting",
           "outcome_type": "insight"
         }
@@ -2636,7 +2702,7 @@
     {
       "source": "prototyping",
       "target": "insight",
-      "value": 2,
+      "value": 3,
       "events": [
         {
           "id": "Y1-P005",
@@ -2665,6 +2731,21 @@
           "tags": "ingestion; v&a; records",
           "source_type": "coding",
           "source_label": "Ingest V&A East Storehouse DDR material",
+          "practice_action": "prototyping",
+          "outcome_type": "insight"
+        },
+        {
+          "id": "Y1-J116",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "conversation",
+          "affect": "uncertain",
+          "reflexive_note": "What a great day working with the legendary Ian Gabb. I hadn't worked with hot metal since 1985. Letterpress is such a wonderful medium. We printed a series of postcards on lovely 400gsm stock and decided on a festive fluorescent red ink.",
+          "evidence_link": "Letterpress postcards",
+          "tags": "letterpress, hot metal typography, materiality, craft practice, experiential learning",
+          "source_type": "machine learning",
+          "source_label": "Letterpress induction course with Ian Gabb",
           "practice_action": "prototyping",
           "outcome_type": "insight"
         }
@@ -3966,7 +4047,7 @@
     {
       "source": "documenting",
       "target": "confidence",
-      "value": 16,
+      "value": 17,
       "events": [
         {
           "id": "Y1-J032",
@@ -4205,6 +4286,21 @@
           "tags": "biennale identity, industry press, marcomms, visual applications, value proposition",
           "source_type": "graphic design",
           "source_label": "Second iteration of Biennale identity marcomms for industry press",
+          "practice_action": "documenting",
+          "outcome_type": "confidence"
+        },
+        {
+          "id": "Y1-J117",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "image",
+          "affect": "energised",
+          "reflexive_note": "Pleased to see the identity was well receivedon social media platforms judging by the number of likes. All good.",
+          "evidence_link": "Social media posts on LinkedIn and Intagram",
+          "tags": "visual identity, social media, campaign launch, audience engagement, design reception",
+          "source_type": "graphic design",
+          "source_label": "Biennale social media campaign goes live",
           "practice_action": "documenting",
           "outcome_type": "confidence"
         }
@@ -4851,7 +4947,7 @@
     {
       "source": "mapping",
       "target": "clarification",
-      "value": 4,
+      "value": 5,
       "events": [
         {
           "id": "Y1-P036",
@@ -4910,6 +5006,21 @@
           "tags": "archival metadata; documentary provenance; digitisation; source integrity; archival methodology",
           "source_type": "archival research",
           "source_label": "Cataloging DDR archive documents",
+          "practice_action": "mapping",
+          "outcome_type": "clarification"
+        },
+        {
+          "id": "Y1-J115",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "conversation",
+          "affect": "unsettled",
+          "reflexive_note": "Very useful walk though Batttersea to look at signage and wayfinding requirements for the Biennale. There is a lot of work but I am confident now having bought Signage Systems & Information Graphics: A Professional Sourcebook and You Are Here 2: A New Approach to Signage and Wayfinding books to support my design execution.",
+          "evidence_link": "Documentation from Sarah MacDonald",
+          "tags": "signage, wayfinding, environmental graphic design, spatial analysis, design research",
+          "source_type": "conversation",
+          "source_label": "Biennale site visit for signage and wayfinding",
           "practice_action": "mapping",
           "outcome_type": "clarification"
         }
@@ -7253,7 +7364,7 @@
     {
       "source": "writing",
       "target": "question",
-      "value": 1,
+      "value": 2,
       "events": [
         {
           "id": "Y1-W020",
@@ -7267,6 +7378,21 @@
           "tags": "design publicity; creative press; research dissemination; professional recognition",
           "source_type": "writing",
           "source_label": "Invitation to pitch to industry press",
+          "practice_action": "writing",
+          "outcome_type": "question"
+        },
+        {
+          "id": "Y1-J118",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "presentation",
+          "affect": "uncertain",
+          "reflexive_note": "Prepared a document to position the value space for RCA to support my submission. Took a couple of hours but certainly time well spent as they have agreed. Now comes the hard work.",
+          "evidence_link": "Email confirmations from Teal Triggs, Sarah MacDonald and Hala Mansour",
+          "tags": "D&AD, institutional sponsorship, strategic advocacy, design excellence, professional recognition",
+          "source_type": "conversation",
+          "source_label": "Confirmation of D&AD sponsorship",
           "practice_action": "writing",
           "outcome_type": "question"
         }
@@ -7379,6 +7505,160 @@
           "source_label": "My friction research group interests and objectives",
           "practice_action": "mapping",
           "outcome_type": "question"
+        }
+      ]
+    },
+    {
+      "source": "conversation:Gary Johnstone oral history interview",
+      "target": "documenting",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J114",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "archive",
+          "medium": "conversation",
+          "affect": "excited",
+          "reflexive_note": "Most enjoyable oral history conversation with Gary. I am somewhat envious of his free thinking, free spirit recollections of doing his masters at the RCA in the early 80s. His generation went on to hugely influence my undergraduate and early career years.",
+          "evidence_link": "Oral history audio recording",
+          "tags": "oral history, RCA, design education, generational influence, personal testimony",
+          "source_type": "conversation",
+          "source_label": "Gary Johnstone oral history interview",
+          "practice_action": "documenting",
+          "outcome_type": "insight"
+        }
+      ]
+    },
+    {
+      "source": "conversation:Biennale site visit for signage and wayfinding",
+      "target": "mapping",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J115",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "conversation",
+          "affect": "unsettled",
+          "reflexive_note": "Very useful walk though Batttersea to look at signage and wayfinding requirements for the Biennale. There is a lot of work but I am confident now having bought Signage Systems & Information Graphics: A Professional Sourcebook and You Are Here 2: A New Approach to Signage and Wayfinding books to support my design execution.",
+          "evidence_link": "Documentation from Sarah MacDonald",
+          "tags": "signage, wayfinding, environmental graphic design, spatial analysis, design research",
+          "source_type": "conversation",
+          "source_label": "Biennale site visit for signage and wayfinding",
+          "practice_action": "mapping",
+          "outcome_type": "clarification"
+        }
+      ]
+    },
+    {
+      "source": "machine learning:Letterpress induction course with Ian Gabb",
+      "target": "prototyping",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J116",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "conversation",
+          "affect": "uncertain",
+          "reflexive_note": "What a great day working with the legendary Ian Gabb. I hadn't worked with hot metal since 1985. Letterpress is such a wonderful medium. We printed a series of postcards on lovely 400gsm stock and decided on a festive fluorescent red ink.",
+          "evidence_link": "Letterpress postcards",
+          "tags": "letterpress, hot metal typography, materiality, craft practice, experiential learning",
+          "source_type": "machine learning",
+          "source_label": "Letterpress induction course with Ian Gabb",
+          "practice_action": "prototyping",
+          "outcome_type": "insight"
+        }
+      ]
+    },
+    {
+      "source": "graphic design:Biennale social media campaign goes live",
+      "target": "documenting",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J117",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "image",
+          "affect": "energised",
+          "reflexive_note": "Pleased to see the identity was well receivedon social media platforms judging by the number of likes. All good.",
+          "evidence_link": "Social media posts on LinkedIn and Intagram",
+          "tags": "visual identity, social media, campaign launch, audience engagement, design reception",
+          "source_type": "graphic design",
+          "source_label": "Biennale social media campaign goes live",
+          "practice_action": "documenting",
+          "outcome_type": "confidence"
+        }
+      ]
+    },
+    {
+      "source": "conversation:Confirmation of D&AD sponsorship",
+      "target": "writing",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J118",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "presentation",
+          "affect": "uncertain",
+          "reflexive_note": "Prepared a document to position the value space for RCA to support my submission. Took a couple of hours but certainly time well spent as they have agreed. Now comes the hard work.",
+          "evidence_link": "Email confirmations from Teal Triggs, Sarah MacDonald and Hala Mansour",
+          "tags": "D&AD, institutional sponsorship, strategic advocacy, design excellence, professional recognition",
+          "source_type": "conversation",
+          "source_label": "Confirmation of D&AD sponsorship",
+          "practice_action": "writing",
+          "outcome_type": "question"
+        }
+      ]
+    },
+    {
+      "source": "machine learning:LLM dead end (again)",
+      "target": "testing",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J119",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "machine learning",
+          "medium": "code",
+          "affect": "frustrated",
+          "reflexive_note": "Bloody awful. This is turning out to be the biggest pain point of the PhD. I just can't get the LLM's to respond with EBSA (evidentually bounded scholarly articulation). Pain!",
+          "evidence_link": "Runpod expenditure, hours of my life wasted",
+          "tags": "LLM, EBSA, model evaluation, methodological impasse, computational experimentation",
+          "source_type": "machine learning",
+          "source_label": "LLM dead end (again)",
+          "practice_action": "testing",
+          "outcome_type": "dead end"
+        }
+      ]
+    },
+    {
+      "source": "archival research:Ingestion of DDR archive materials from the V&A",
+      "target": "documenting",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J120",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "reflexivity",
+          "medium": "text",
+          "affect": "reflective",
+          "reflexive_note": "Ripped through uploading 170 documents to the content management system I have built. Took two days flat out, but it works. Flipping good having built it from scratch. A welcome counterpoint from bloody machine learning pain.",
+          "evidence_link": "ddrarchive.org, admin.ddrarchive.org",
+          "tags": "DDR, archival ingestion, V&A, digital infrastructure, archival preservation",
+          "source_type": "archival research",
+          "source_label": "Ingestion of DDR archive materials from the V&A",
+          "practice_action": "documenting",
+          "outcome_type": "clarification"
         }
       ]
     }
@@ -10100,6 +10380,111 @@
       "source_label": "My friction research group interests and objectives",
       "practice_action": "mapping",
       "outcome_type": "question"
+    },
+    {
+      "id": "Y1-J114",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "archive",
+      "medium": "conversation",
+      "affect": "excited",
+      "reflexive_note": "Most enjoyable oral history conversation with Gary. I am somewhat envious of his free thinking, free spirit recollections of doing his masters at the RCA in the early 80s. His generation went on to hugely influence my undergraduate and early career years.",
+      "evidence_link": "Oral history audio recording",
+      "tags": "oral history, RCA, design education, generational influence, personal testimony",
+      "source_type": "conversation",
+      "source_label": "Gary Johnstone oral history interview",
+      "practice_action": "documenting",
+      "outcome_type": "insight"
+    },
+    {
+      "id": "Y1-J115",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "graphic design",
+      "medium": "conversation",
+      "affect": "unsettled",
+      "reflexive_note": "Very useful walk though Batttersea to look at signage and wayfinding requirements for the Biennale. There is a lot of work but I am confident now having bought Signage Systems & Information Graphics: A Professional Sourcebook and You Are Here 2: A New Approach to Signage and Wayfinding books to support my design execution.",
+      "evidence_link": "Documentation from Sarah MacDonald",
+      "tags": "signage, wayfinding, environmental graphic design, spatial analysis, design research",
+      "source_type": "conversation",
+      "source_label": "Biennale site visit for signage and wayfinding",
+      "practice_action": "mapping",
+      "outcome_type": "clarification"
+    },
+    {
+      "id": "Y1-J116",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "graphic design",
+      "medium": "conversation",
+      "affect": "uncertain",
+      "reflexive_note": "What a great day working with the legendary Ian Gabb. I hadn't worked with hot metal since 1985. Letterpress is such a wonderful medium. We printed a series of postcards on lovely 400gsm stock and decided on a festive fluorescent red ink.",
+      "evidence_link": "Letterpress postcards",
+      "tags": "letterpress, hot metal typography, materiality, craft practice, experiential learning",
+      "source_type": "machine learning",
+      "source_label": "Letterpress induction course with Ian Gabb",
+      "practice_action": "prototyping",
+      "outcome_type": "insight"
+    },
+    {
+      "id": "Y1-J117",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "graphic design",
+      "medium": "image",
+      "affect": "energised",
+      "reflexive_note": "Pleased to see the identity was well receivedon social media platforms judging by the number of likes. All good.",
+      "evidence_link": "Social media posts on LinkedIn and Intagram",
+      "tags": "visual identity, social media, campaign launch, audience engagement, design reception",
+      "source_type": "graphic design",
+      "source_label": "Biennale social media campaign goes live",
+      "practice_action": "documenting",
+      "outcome_type": "confidence"
+    },
+    {
+      "id": "Y1-J118",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "graphic design",
+      "medium": "presentation",
+      "affect": "uncertain",
+      "reflexive_note": "Prepared a document to position the value space for RCA to support my submission. Took a couple of hours but certainly time well spent as they have agreed. Now comes the hard work.",
+      "evidence_link": "Email confirmations from Teal Triggs, Sarah MacDonald and Hala Mansour",
+      "tags": "D&AD, institutional sponsorship, strategic advocacy, design excellence, professional recognition",
+      "source_type": "conversation",
+      "source_label": "Confirmation of D&AD sponsorship",
+      "practice_action": "writing",
+      "outcome_type": "question"
+    },
+    {
+      "id": "Y1-J119",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "machine learning",
+      "medium": "code",
+      "affect": "frustrated",
+      "reflexive_note": "Bloody awful. This is turning out to be the biggest pain point of the PhD. I just can't get the LLM's to respond with EBSA (evidentually bounded scholarly articulation). Pain!",
+      "evidence_link": "Runpod expenditure, hours of my life wasted",
+      "tags": "LLM, EBSA, model evaluation, methodological impasse, computational experimentation",
+      "source_type": "machine learning",
+      "source_label": "LLM dead end (again)",
+      "practice_action": "testing",
+      "outcome_type": "dead end"
+    },
+    {
+      "id": "Y1-J120",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "reflexivity",
+      "medium": "text",
+      "affect": "reflective",
+      "reflexive_note": "Ripped through uploading 170 documents to the content management system I have built. Took two days flat out, but it works. Flipping good having built it from scratch. A welcome counterpoint from bloody machine learning pain.",
+      "evidence_link": "ddrarchive.org, admin.ddrarchive.org",
+      "tags": "DDR, archival ingestion, V&A, digital infrastructure, archival preservation",
+      "source_type": "archival research",
+      "source_label": "Ingestion of DDR archive materials from the V&A",
+      "practice_action": "documenting",
+      "outcome_type": "clarification"
     }
   ],
   "lookups": [
