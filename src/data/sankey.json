@@ -554,6 +554,21 @@
     },
     {
       "id": "writing:Invitation to pitch to industry press"
+    },
+    {
+      "id": "conversation:November supervision feedback"
+    },
+    {
+      "id": "graphic design:Second iteration of Biennale identity marcomms for industry press"
+    },
+    {
+      "id": "archival research:Oral histories first wave progress"
+    },
+    {
+      "id": "data science:LLM dead end"
+    },
+    {
+      "id": "conversation:My friction research group interests and objectives"
     }
   ],
   "links": [
@@ -626,7 +641,7 @@
     {
       "source": "documenting",
       "target": "clarification",
-      "value": 20,
+      "value": 21,
       "events": [
         {
           "id": "Y1-J002",
@@ -925,6 +940,21 @@
           "tags": "graphic design, generative design, open source, creative commons",
           "source_type": "graphic design",
           "source_label": "Graphic design gestalt engine",
+          "practice_action": "documenting",
+          "outcome_type": "clarification"
+        },
+        {
+          "id": "Y1-J111",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "method",
+          "medium": "text",
+          "affect": "excited",
+          "reflexive_note": "John Woord's interview and transcript uploaded to the DDR archive api. Sounds and reads very well indeed. So pleased to use the Zoom H8 and Shure mic's for interviews. Eileen Adams, Max Henrion, Judith Wright and Gary Johnstone in the bag; ready for post processing.",
+          "evidence_link": "WAV master, 320kbps mp3, MsWord transcript, https://ddrarchive.org/api",
+          "tags": "oral histories, archival integration, interview transcription, audio recording, primary evidence",
+          "source_type": "archival research",
+          "source_label": "Oral histories first wave progress",
           "practice_action": "documenting",
           "outcome_type": "clarification"
         }
@@ -2709,7 +2739,7 @@
     {
       "source": "prototyping",
       "target": "dead end",
-      "value": 2,
+      "value": 3,
       "events": [
         {
           "id": "Y1-J015",
@@ -2738,6 +2768,21 @@
           "tags": "missingness; metadata; API; schema; archive; dead end",
           "source_type": "coding",
           "source_label": "Database payload expansion to highlight archive missingness",
+          "practice_action": "prototyping",
+          "outcome_type": "dead end"
+        },
+        {
+          "id": "Y1-J112",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "machine learning",
+          "medium": "prototype",
+          "affect": "unsettled",
+          "reflexive_note": "Having reached a methodological impasse with conventional prompt engineering and the initial fine-tuning of an 8B large language model, neither of which demonstrated sufficiently robust improvements in critical synthesis, relational inference or scholarly articulation whilst preserving evidential integrity, I redirected my research towards the development of Evidentially Bounded Scholarly Articulation (EBSA), constructing a richer, archival evidence-based training corpus and establishing the technical feasibility of locally fine-tuning a 30-billion-parameter Granite model.",
+          "evidence_link": "EBSA , LLM Evaluation, Methodological Reorientation and Model Fine-Tuning",
+          "tags": "LLM evaluation, methodological impasse, EBSA, archival training corpus, model fine-tuning",
+          "source_type": "data science",
+          "source_label": "LLM dead end",
           "practice_action": "prototyping",
           "outcome_type": "dead end"
         }
@@ -3921,7 +3966,7 @@
     {
       "source": "documenting",
       "target": "confidence",
-      "value": 14,
+      "value": 16,
       "events": [
         {
           "id": "Y1-J032",
@@ -4130,6 +4175,36 @@
           "tags": "biennale identity; stakeholder feedback; design leadership; peer recognition; research communication",
           "source_type": "conversation",
           "source_label": "Feedback from Biennale presentation to full committee",
+          "practice_action": "documenting",
+          "outcome_type": "confidence"
+        },
+        {
+          "id": "Y1-J109",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "reflexivity",
+          "medium": "conversation",
+          "affect": "energised",
+          "reflexive_note": "Favourable feedback from Teal and Stephen. Supervision confirmed progress across archival digitisation, oral histories and the research instrument, and agreed to prioritise critical analysis, scholarly writing and preparation for the June 2027 confirmation, with a demonstration of the research practice at the next meeting on 12 January 2027.",
+          "evidence_link": "November SR1 report",
+          "tags": "supervision feedback, research progress, critical analysis, scholarly writing, confirmation preparation",
+          "source_type": "conversation",
+          "source_label": "November supervision feedback",
+          "practice_action": "documenting",
+          "outcome_type": "confidence"
+        },
+        {
+          "id": "Y1-J110",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "image",
+          "affect": "reflective",
+          "reflexive_note": "As per Faye's feedback I prepared a set of marcoms covering the breadth, deplth and range of the Biennale's identity and it's application to social media, online and offline wayfinding and signge. It's now a solid value proposition. If there is no industry press uptake I am done with the bloody industry.",
+          "evidence_link": "Figma files, hi-res PNG's, QuickTime",
+          "tags": "biennale identity, industry press, marcomms, visual applications, value proposition",
+          "source_type": "graphic design",
+          "source_label": "Second iteration of Biennale identity marcomms for industry press",
           "practice_action": "documenting",
           "outcome_type": "confidence"
         }
@@ -5879,7 +5954,7 @@
     {
       "source": "mapping",
       "target": "question",
-      "value": 1,
+      "value": 2,
       "events": [
         {
           "id": "Y1-J074",
@@ -5893,6 +5968,21 @@
           "tags": "friction; research culture; reflexivity; uncertainty; graphic design",
           "source_type": "conversation",
           "source_label": "RCA's Friction research group kick off meeting",
+          "practice_action": "mapping",
+          "outcome_type": "question"
+        },
+        {
+          "id": "Y1-J113",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "reflexivity",
+          "medium": "conversation",
+          "affect": "uncertain",
+          "reflexive_note": "Here's my pitch: My interest is in the state of UK graphic design as a strategic and organisational practice: what has happened to �big D� Design in terms of solving problems rather than making something pretty the client has asked for, and where is it delivering-or failing to deliver-value? I�d like to explore whether a substantial, evidence-led industry report could map the current constraints, identify the key tensions, and offer practical recommendations, combining the strategic clarity of a McKinsey report with the situated, participatory approach of Imagination Lancaster. If RCA don't go for this they are seriously out of touch. I will resign and leave them to their E,D+I outreach workshops in Tower Hamlets. And yes, I am being acerbic.",
+          "evidence_link": "Workshop participation",
+          "tags": "graphic design industry, strategic design, design value, professional practice, institutional critique",
+          "source_type": "conversation",
+          "source_label": "My friction research group interests and objectives",
           "practice_action": "mapping",
           "outcome_type": "question"
         }
@@ -7178,6 +7268,116 @@
           "source_type": "writing",
           "source_label": "Invitation to pitch to industry press",
           "practice_action": "writing",
+          "outcome_type": "question"
+        }
+      ]
+    },
+    {
+      "source": "conversation:November supervision feedback",
+      "target": "documenting",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J109",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "reflexivity",
+          "medium": "conversation",
+          "affect": "energised",
+          "reflexive_note": "Favourable feedback from Teal and Stephen. Supervision confirmed progress across archival digitisation, oral histories and the research instrument, and agreed to prioritise critical analysis, scholarly writing and preparation for the June 2027 confirmation, with a demonstration of the research practice at the next meeting on 12 January 2027.",
+          "evidence_link": "November SR1 report",
+          "tags": "supervision feedback, research progress, critical analysis, scholarly writing, confirmation preparation",
+          "source_type": "conversation",
+          "source_label": "November supervision feedback",
+          "practice_action": "documenting",
+          "outcome_type": "confidence"
+        }
+      ]
+    },
+    {
+      "source": "graphic design:Second iteration of Biennale identity marcomms for industry press",
+      "target": "documenting",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J110",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "image",
+          "affect": "reflective",
+          "reflexive_note": "As per Faye's feedback I prepared a set of marcoms covering the breadth, deplth and range of the Biennale's identity and it's application to social media, online and offline wayfinding and signge. It's now a solid value proposition. If there is no industry press uptake I am done with the bloody industry.",
+          "evidence_link": "Figma files, hi-res PNG's, QuickTime",
+          "tags": "biennale identity, industry press, marcomms, visual applications, value proposition",
+          "source_type": "graphic design",
+          "source_label": "Second iteration of Biennale identity marcomms for industry press",
+          "practice_action": "documenting",
+          "outcome_type": "confidence"
+        }
+      ]
+    },
+    {
+      "source": "archival research:Oral histories first wave progress",
+      "target": "documenting",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J111",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "method",
+          "medium": "text",
+          "affect": "excited",
+          "reflexive_note": "John Woord's interview and transcript uploaded to the DDR archive api. Sounds and reads very well indeed. So pleased to use the Zoom H8 and Shure mic's for interviews. Eileen Adams, Max Henrion, Judith Wright and Gary Johnstone in the bag; ready for post processing.",
+          "evidence_link": "WAV master, 320kbps mp3, MsWord transcript, https://ddrarchive.org/api",
+          "tags": "oral histories, archival integration, interview transcription, audio recording, primary evidence",
+          "source_type": "archival research",
+          "source_label": "Oral histories first wave progress",
+          "practice_action": "documenting",
+          "outcome_type": "clarification"
+        }
+      ]
+    },
+    {
+      "source": "data science:LLM dead end",
+      "target": "prototyping",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J112",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "machine learning",
+          "medium": "prototype",
+          "affect": "unsettled",
+          "reflexive_note": "Having reached a methodological impasse with conventional prompt engineering and the initial fine-tuning of an 8B large language model, neither of which demonstrated sufficiently robust improvements in critical synthesis, relational inference or scholarly articulation whilst preserving evidential integrity, I redirected my research towards the development of Evidentially Bounded Scholarly Articulation (EBSA), constructing a richer, archival evidence-based training corpus and establishing the technical feasibility of locally fine-tuning a 30-billion-parameter Granite model.",
+          "evidence_link": "EBSA , LLM Evaluation, Methodological Reorientation and Model Fine-Tuning",
+          "tags": "LLM evaluation, methodological impasse, EBSA, archival training corpus, model fine-tuning",
+          "source_type": "data science",
+          "source_label": "LLM dead end",
+          "practice_action": "prototyping",
+          "outcome_type": "dead end"
+        }
+      ]
+    },
+    {
+      "source": "conversation:My friction research group interests and objectives",
+      "target": "mapping",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J113",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "reflexivity",
+          "medium": "conversation",
+          "affect": "uncertain",
+          "reflexive_note": "Here's my pitch: My interest is in the state of UK graphic design as a strategic and organisational practice: what has happened to �big D� Design in terms of solving problems rather than making something pretty the client has asked for, and where is it delivering-or failing to deliver-value? I�d like to explore whether a substantial, evidence-led industry report could map the current constraints, identify the key tensions, and offer practical recommendations, combining the strategic clarity of a McKinsey report with the situated, participatory approach of Imagination Lancaster. If RCA don't go for this they are seriously out of touch. I will resign and leave them to their E,D+I outreach workshops in Tower Hamlets. And yes, I am being acerbic.",
+          "evidence_link": "Workshop participation",
+          "tags": "graphic design industry, strategic design, design value, professional practice, institutional critique",
+          "source_type": "conversation",
+          "source_label": "My friction research group interests and objectives",
+          "practice_action": "mapping",
           "outcome_type": "question"
         }
       ]
@@ -9824,6 +10024,81 @@
       "source_type": "writing",
       "source_label": "Invitation to pitch to industry press",
       "practice_action": "writing",
+      "outcome_type": "question"
+    },
+    {
+      "id": "Y1-J109",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "reflexivity",
+      "medium": "conversation",
+      "affect": "energised",
+      "reflexive_note": "Favourable feedback from Teal and Stephen. Supervision confirmed progress across archival digitisation, oral histories and the research instrument, and agreed to prioritise critical analysis, scholarly writing and preparation for the June 2027 confirmation, with a demonstration of the research practice at the next meeting on 12 January 2027.",
+      "evidence_link": "November SR1 report",
+      "tags": "supervision feedback, research progress, critical analysis, scholarly writing, confirmation preparation",
+      "source_type": "conversation",
+      "source_label": "November supervision feedback",
+      "practice_action": "documenting",
+      "outcome_type": "confidence"
+    },
+    {
+      "id": "Y1-J110",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "graphic design",
+      "medium": "image",
+      "affect": "reflective",
+      "reflexive_note": "As per Faye's feedback I prepared a set of marcoms covering the breadth, deplth and range of the Biennale's identity and it's application to social media, online and offline wayfinding and signge. It's now a solid value proposition. If there is no industry press uptake I am done with the bloody industry.",
+      "evidence_link": "Figma files, hi-res PNG's, QuickTime",
+      "tags": "biennale identity, industry press, marcomms, visual applications, value proposition",
+      "source_type": "graphic design",
+      "source_label": "Second iteration of Biennale identity marcomms for industry press",
+      "practice_action": "documenting",
+      "outcome_type": "confidence"
+    },
+    {
+      "id": "Y1-J111",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "method",
+      "medium": "text",
+      "affect": "excited",
+      "reflexive_note": "John Woord's interview and transcript uploaded to the DDR archive api. Sounds and reads very well indeed. So pleased to use the Zoom H8 and Shure mic's for interviews. Eileen Adams, Max Henrion, Judith Wright and Gary Johnstone in the bag; ready for post processing.",
+      "evidence_link": "WAV master, 320kbps mp3, MsWord transcript, https://ddrarchive.org/api",
+      "tags": "oral histories, archival integration, interview transcription, audio recording, primary evidence",
+      "source_type": "archival research",
+      "source_label": "Oral histories first wave progress",
+      "practice_action": "documenting",
+      "outcome_type": "clarification"
+    },
+    {
+      "id": "Y1-J112",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "machine learning",
+      "medium": "prototype",
+      "affect": "unsettled",
+      "reflexive_note": "Having reached a methodological impasse with conventional prompt engineering and the initial fine-tuning of an 8B large language model, neither of which demonstrated sufficiently robust improvements in critical synthesis, relational inference or scholarly articulation whilst preserving evidential integrity, I redirected my research towards the development of Evidentially Bounded Scholarly Articulation (EBSA), constructing a richer, archival evidence-based training corpus and establishing the technical feasibility of locally fine-tuning a 30-billion-parameter Granite model.",
+      "evidence_link": "EBSA , LLM Evaluation, Methodological Reorientation and Model Fine-Tuning",
+      "tags": "LLM evaluation, methodological impasse, EBSA, archival training corpus, model fine-tuning",
+      "source_type": "data science",
+      "source_label": "LLM dead end",
+      "practice_action": "prototyping",
+      "outcome_type": "dead end"
+    },
+    {
+      "id": "Y1-J113",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "reflexivity",
+      "medium": "conversation",
+      "affect": "uncertain",
+      "reflexive_note": "Here's my pitch: My interest is in the state of UK graphic design as a strategic and organisational practice: what has happened to �big D� Design in terms of solving problems rather than making something pretty the client has asked for, and where is it delivering-or failing to deliver-value? I�d like to explore whether a substantial, evidence-led industry report could map the current constraints, identify the key tensions, and offer practical recommendations, combining the strategic clarity of a McKinsey report with the situated, participatory approach of Imagination Lancaster. If RCA don't go for this they are seriously out of touch. I will resign and leave them to their E,D+I outreach workshops in Tower Hamlets. And yes, I am being acerbic.",
+      "evidence_link": "Workshop participation",
+      "tags": "graphic design industry, strategic design, design value, professional practice, institutional critique",
+      "source_type": "conversation",
+      "source_label": "My friction research group interests and objectives",
+      "practice_action": "mapping",
       "outcome_type": "question"
     }
   ],
