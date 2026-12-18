@@ -590,6 +590,24 @@
     },
     {
       "id": "archival research:Ingestion of DDR archive materials from the V&A"
+    },
+    {
+      "id": "archival research:DDR archive keywording"
+    },
+    {
+      "id": "archival research:Research instrument ingestion"
+    },
+    {
+      "id": "graphic design:Biennale signage and wayfinding artwork"
+    },
+    {
+      "id": "machine learning:EBSA up and running"
+    },
+    {
+      "id": "writing:Drafting E&PDE paper"
+    },
+    {
+      "id": "graphic design:Biennale exhibit wireframe in After Effects"
     }
   ],
   "links": [
@@ -662,7 +680,7 @@
     {
       "source": "documenting",
       "target": "clarification",
-      "value": 22,
+      "value": 23,
       "events": [
         {
           "id": "Y1-J002",
@@ -991,6 +1009,21 @@
           "tags": "DDR, archival ingestion, V&A, digital infrastructure, archival preservation",
           "source_type": "archival research",
           "source_label": "Ingestion of DDR archive materials from the V&A",
+          "practice_action": "documenting",
+          "outcome_type": "clarification"
+        },
+        {
+          "id": "Y1-J122",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "archive",
+          "medium": "text",
+          "affect": "reflective",
+          "reflexive_note": "Refreshed Docling in the research instrument so we now have 286 documents and over 6,000 pages of data to work from.",
+          "evidence_link": "innovationdesign.io",
+          "tags": "Docling, document ingestion, corpus expansion, data extraction, research instrument, archival digitisation",
+          "source_type": "archival research",
+          "source_label": "Research instrument ingestion",
           "practice_action": "documenting",
           "outcome_type": "clarification"
         }
@@ -3463,7 +3496,7 @@
     {
       "source": "prototyping",
       "target": "confidence",
-      "value": 12,
+      "value": 14,
       "events": [
         {
           "id": "Y1-J022",
@@ -3642,6 +3675,36 @@
           "tags": "visual identity; design excellence; professional recognition; creative confidence; institutional sponsorship",
           "source_type": "graphic design",
           "source_label": "Biennale identity development and D&AD and TTDC consideration",
+          "practice_action": "prototyping",
+          "outcome_type": "confidence"
+        },
+        {
+          "id": "Y1-J123",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "prototype",
+          "affect": "reflective",
+          "reflexive_note": "New workflow with Apple Script to set the job up and help with AI working out the matchs for the elastic margins and typographic system. Good to go first week of January now.",
+          "evidence_link": "InDesign and AppleScript",
+          "tags": "Signage and wayfinding, artwork automation, AppleScript, typographic systems, responsive grids, production workflow",
+          "source_type": "graphic design",
+          "source_label": "Biennale signage and wayfinding artwork",
+          "practice_action": "prototyping",
+          "outcome_type": "confidence"
+        },
+        {
+          "id": "Y1-J124",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "machine learning",
+          "medium": "presentation",
+          "affect": "energised",
+          "reflexive_note": "After five months of pain it bloody works! Boom! Saved runs will help facilitate demonstrations. EBSA still needs refining but goodness me it's bloody clever. Never give up.",
+          "evidence_link": "innovationdesign.io",
+          "tags": "EBSA, machine learning, evidentially bounded inference, prototype validation, methodological perseverance, scholarly articulation",
+          "source_type": "machine learning",
+          "source_label": "EBSA up and running",
           "practice_action": "prototyping",
           "outcome_type": "confidence"
         }
@@ -4947,7 +5010,7 @@
     {
       "source": "mapping",
       "target": "clarification",
-      "value": 5,
+      "value": 6,
       "events": [
         {
           "id": "Y1-P036",
@@ -5021,6 +5084,21 @@
           "tags": "signage, wayfinding, environmental graphic design, spatial analysis, design research",
           "source_type": "conversation",
           "source_label": "Biennale site visit for signage and wayfinding",
+          "practice_action": "mapping",
+          "outcome_type": "clarification"
+        },
+        {
+          "id": "Y1-J121",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "archive",
+          "medium": "text",
+          "affect": "reflective",
+          "reflexive_note": "Pleased to get the latest documents keyworded, bless SQL for making this reasonably painless.",
+          "evidence_link": "ddrarchive.org, admin.ddrarchive.org",
+          "tags": "Archival keywording, metadata enrichment, SQL, archival discoverability, information classification, corpus management",
+          "source_type": "archival research",
+          "source_label": "DDR archive keywording",
           "practice_action": "mapping",
           "outcome_type": "clarification"
         }
@@ -6528,7 +6606,7 @@
     {
       "source": "prototyping",
       "target": "question",
-      "value": 1,
+      "value": 2,
       "events": [
         {
           "id": "Y1-J082",
@@ -6542,6 +6620,21 @@
           "tags": "ML; AI; Qwen; BAAI general embedding",
           "source_type": "machine learning",
           "source_label": "Research instrument analysis build",
+          "practice_action": "prototyping",
+          "outcome_type": "question"
+        },
+        {
+          "id": "Y1-J125",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "reflexivity",
+          "medium": "prototype",
+          "affect": "uncertain",
+          "reflexive_note": "Bit of light relief preparing the Biennale anuimatic, alwayd fun to play with After Effects and this give me an opportunity to dip into TouchDesigner as well in January.",
+          "evidence_link": "After Effects and AppleScript",
+          "tags": "Generative graphic design, motion graphics, animatics, creative experimentation, temporal design, TouchDesigner",
+          "source_type": "graphic design",
+          "source_label": "Biennale exhibit wireframe in After Effects",
           "practice_action": "prototyping",
           "outcome_type": "question"
         }
@@ -7364,7 +7457,7 @@
     {
       "source": "writing",
       "target": "question",
-      "value": 2,
+      "value": 3,
       "events": [
         {
           "id": "Y1-W020",
@@ -7393,6 +7486,21 @@
           "tags": "D&AD, institutional sponsorship, strategic advocacy, design excellence, professional recognition",
           "source_type": "conversation",
           "source_label": "Confirmation of D&AD sponsorship",
+          "practice_action": "writing",
+          "outcome_type": "question"
+        },
+        {
+          "id": "Y1-W021",
+          "period": "Year 2 / Term 1",
+          "series": "writing",
+          "theme": "method",
+          "medium": "text",
+          "affect": "uncertain",
+          "reflexive_note": "Good to back in the saddle of writing as a warm up to some PhD thesis heay lifting. Some interesting new literature on design education, so very aligned to the thesis. Looking forward to nailing this one by February deadline. TU Delft  will have no reason to reject it.",
+          "evidence_link": "Academic writing storylining in MsWord",
+          "tags": "Scholarly writing, E&PDE 2027, critical literature synthesis, design education, research positioning, scholarly contribution",
+          "source_type": "writing",
+          "source_label": "Drafting E&PDE paper",
           "practice_action": "writing",
           "outcome_type": "question"
         }
@@ -7659,6 +7767,138 @@
           "source_label": "Ingestion of DDR archive materials from the V&A",
           "practice_action": "documenting",
           "outcome_type": "clarification"
+        }
+      ]
+    },
+    {
+      "source": "archival research:DDR archive keywording",
+      "target": "mapping",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J121",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "archive",
+          "medium": "text",
+          "affect": "reflective",
+          "reflexive_note": "Pleased to get the latest documents keyworded, bless SQL for making this reasonably painless.",
+          "evidence_link": "ddrarchive.org, admin.ddrarchive.org",
+          "tags": "Archival keywording, metadata enrichment, SQL, archival discoverability, information classification, corpus management",
+          "source_type": "archival research",
+          "source_label": "DDR archive keywording",
+          "practice_action": "mapping",
+          "outcome_type": "clarification"
+        }
+      ]
+    },
+    {
+      "source": "archival research:Research instrument ingestion",
+      "target": "documenting",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J122",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "archive",
+          "medium": "text",
+          "affect": "reflective",
+          "reflexive_note": "Refreshed Docling in the research instrument so we now have 286 documents and over 6,000 pages of data to work from.",
+          "evidence_link": "innovationdesign.io",
+          "tags": "Docling, document ingestion, corpus expansion, data extraction, research instrument, archival digitisation",
+          "source_type": "archival research",
+          "source_label": "Research instrument ingestion",
+          "practice_action": "documenting",
+          "outcome_type": "clarification"
+        }
+      ]
+    },
+    {
+      "source": "graphic design:Biennale signage and wayfinding artwork",
+      "target": "prototyping",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J123",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "prototype",
+          "affect": "reflective",
+          "reflexive_note": "New workflow with Apple Script to set the job up and help with AI working out the matchs for the elastic margins and typographic system. Good to go first week of January now.",
+          "evidence_link": "InDesign and AppleScript",
+          "tags": "Signage and wayfinding, artwork automation, AppleScript, typographic systems, responsive grids, production workflow",
+          "source_type": "graphic design",
+          "source_label": "Biennale signage and wayfinding artwork",
+          "practice_action": "prototyping",
+          "outcome_type": "confidence"
+        }
+      ]
+    },
+    {
+      "source": "machine learning:EBSA up and running",
+      "target": "prototyping",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J124",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "machine learning",
+          "medium": "presentation",
+          "affect": "energised",
+          "reflexive_note": "After five months of pain it bloody works! Boom! Saved runs will help facilitate demonstrations. EBSA still needs refining but goodness me it's bloody clever. Never give up.",
+          "evidence_link": "innovationdesign.io",
+          "tags": "EBSA, machine learning, evidentially bounded inference, prototype validation, methodological perseverance, scholarly articulation",
+          "source_type": "machine learning",
+          "source_label": "EBSA up and running",
+          "practice_action": "prototyping",
+          "outcome_type": "confidence"
+        }
+      ]
+    },
+    {
+      "source": "writing:Drafting E&PDE paper",
+      "target": "writing",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-W021",
+          "period": "Year 2 / Term 1",
+          "series": "writing",
+          "theme": "method",
+          "medium": "text",
+          "affect": "uncertain",
+          "reflexive_note": "Good to back in the saddle of writing as a warm up to some PhD thesis heay lifting. Some interesting new literature on design education, so very aligned to the thesis. Looking forward to nailing this one by February deadline. TU Delft  will have no reason to reject it.",
+          "evidence_link": "Academic writing storylining in MsWord",
+          "tags": "Scholarly writing, E&PDE 2027, critical literature synthesis, design education, research positioning, scholarly contribution",
+          "source_type": "writing",
+          "source_label": "Drafting E&PDE paper",
+          "practice_action": "writing",
+          "outcome_type": "question"
+        }
+      ]
+    },
+    {
+      "source": "graphic design:Biennale exhibit wireframe in After Effects",
+      "target": "prototyping",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J125",
+          "period": "Year 2 / Term 1",
+          "series": "journal",
+          "theme": "reflexivity",
+          "medium": "prototype",
+          "affect": "uncertain",
+          "reflexive_note": "Bit of light relief preparing the Biennale anuimatic, alwayd fun to play with After Effects and this give me an opportunity to dip into TouchDesigner as well in January.",
+          "evidence_link": "After Effects and AppleScript",
+          "tags": "Generative graphic design, motion graphics, animatics, creative experimentation, temporal design, TouchDesigner",
+          "source_type": "graphic design",
+          "source_label": "Biennale exhibit wireframe in After Effects",
+          "practice_action": "prototyping",
+          "outcome_type": "question"
         }
       ]
     }
@@ -10485,6 +10725,96 @@
       "source_label": "Ingestion of DDR archive materials from the V&A",
       "practice_action": "documenting",
       "outcome_type": "clarification"
+    },
+    {
+      "id": "Y1-J121",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "archive",
+      "medium": "text",
+      "affect": "reflective",
+      "reflexive_note": "Pleased to get the latest documents keyworded, bless SQL for making this reasonably painless.",
+      "evidence_link": "ddrarchive.org, admin.ddrarchive.org",
+      "tags": "Archival keywording, metadata enrichment, SQL, archival discoverability, information classification, corpus management",
+      "source_type": "archival research",
+      "source_label": "DDR archive keywording",
+      "practice_action": "mapping",
+      "outcome_type": "clarification"
+    },
+    {
+      "id": "Y1-J122",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "archive",
+      "medium": "text",
+      "affect": "reflective",
+      "reflexive_note": "Refreshed Docling in the research instrument so we now have 286 documents and over 6,000 pages of data to work from.",
+      "evidence_link": "innovationdesign.io",
+      "tags": "Docling, document ingestion, corpus expansion, data extraction, research instrument, archival digitisation",
+      "source_type": "archival research",
+      "source_label": "Research instrument ingestion",
+      "practice_action": "documenting",
+      "outcome_type": "clarification"
+    },
+    {
+      "id": "Y1-J123",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "graphic design",
+      "medium": "prototype",
+      "affect": "reflective",
+      "reflexive_note": "New workflow with Apple Script to set the job up and help with AI working out the matchs for the elastic margins and typographic system. Good to go first week of January now.",
+      "evidence_link": "InDesign and AppleScript",
+      "tags": "Signage and wayfinding, artwork automation, AppleScript, typographic systems, responsive grids, production workflow",
+      "source_type": "graphic design",
+      "source_label": "Biennale signage and wayfinding artwork",
+      "practice_action": "prototyping",
+      "outcome_type": "confidence"
+    },
+    {
+      "id": "Y1-J124",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "machine learning",
+      "medium": "presentation",
+      "affect": "energised",
+      "reflexive_note": "After five months of pain it bloody works! Boom! Saved runs will help facilitate demonstrations. EBSA still needs refining but goodness me it's bloody clever. Never give up.",
+      "evidence_link": "innovationdesign.io",
+      "tags": "EBSA, machine learning, evidentially bounded inference, prototype validation, methodological perseverance, scholarly articulation",
+      "source_type": "machine learning",
+      "source_label": "EBSA up and running",
+      "practice_action": "prototyping",
+      "outcome_type": "confidence"
+    },
+    {
+      "id": "Y1-W021",
+      "period": "Year 2 / Term 1",
+      "series": "writing",
+      "theme": "method",
+      "medium": "text",
+      "affect": "uncertain",
+      "reflexive_note": "Good to back in the saddle of writing as a warm up to some PhD thesis heay lifting. Some interesting new literature on design education, so very aligned to the thesis. Looking forward to nailing this one by February deadline. TU Delft  will have no reason to reject it.",
+      "evidence_link": "Academic writing storylining in MsWord",
+      "tags": "Scholarly writing, E&PDE 2027, critical literature synthesis, design education, research positioning, scholarly contribution",
+      "source_type": "writing",
+      "source_label": "Drafting E&PDE paper",
+      "practice_action": "writing",
+      "outcome_type": "question"
+    },
+    {
+      "id": "Y1-J125",
+      "period": "Year 2 / Term 1",
+      "series": "journal",
+      "theme": "reflexivity",
+      "medium": "prototype",
+      "affect": "uncertain",
+      "reflexive_note": "Bit of light relief preparing the Biennale anuimatic, alwayd fun to play with After Effects and this give me an opportunity to dip into TouchDesigner as well in January.",
+      "evidence_link": "After Effects and AppleScript",
+      "tags": "Generative graphic design, motion graphics, animatics, creative experimentation, temporal design, TouchDesigner",
+      "source_type": "graphic design",
+      "source_label": "Biennale exhibit wireframe in After Effects",
+      "practice_action": "prototyping",
+      "outcome_type": "question"
     }
   ],
   "lookups": [
