@@ -608,6 +608,12 @@
     },
     {
       "id": "graphic design:Biennale exhibit wireframe in After Effects"
+    },
+    {
+      "id": "graphic design:Typographic styles for Biennale signage and wayfinding"
+    },
+    {
+      "id": "graphic design:Touch Design video art for Biennale exhibit"
     }
   ],
   "links": [
@@ -1293,7 +1299,7 @@
     {
       "source": "reframing",
       "target": "insight",
-      "value": 15,
+      "value": 16,
       "events": [
         {
           "id": "Y1-J004",
@@ -1517,6 +1523,21 @@
           "tags": "theoretical framework; critical design historiography; critical archival theory; critical computation; confirmation exam",
           "source_type": "documenting",
           "source_label": "Theoretical framework",
+          "practice_action": "reframing",
+          "outcome_type": "insight"
+        },
+        {
+          "id": "Y1-J127",
+          "period": "Year 2 / Term 3",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "presentation",
+          "affect": "excited",
+          "reflexive_note": "Extraordinary what one can do with Chat GPT, AppleScript and TouchDesigner python Textportwith my  graphic design gestalt engine. A 60 second video artwork that looks stunning built from scratch in three hours.",
+          "evidence_link": "TouchDesigner and AppleScript",
+          "tags": "Generative design; computational creativity; motion graphics; human�AI collaboration; experimental video art",
+          "source_type": "graphic design",
+          "source_label": "Touch Design video art for Biennale exhibit",
           "practice_action": "reframing",
           "outcome_type": "insight"
         }
@@ -4110,7 +4131,7 @@
     {
       "source": "documenting",
       "target": "confidence",
-      "value": 17,
+      "value": 18,
       "events": [
         {
           "id": "Y1-J032",
@@ -4364,6 +4385,21 @@
           "tags": "visual identity, social media, campaign launch, audience engagement, design reception",
           "source_type": "graphic design",
           "source_label": "Biennale social media campaign goes live",
+          "practice_action": "documenting",
+          "outcome_type": "confidence"
+        },
+        {
+          "id": "Y1-J126",
+          "period": "Year 2 / Term 2",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "text",
+          "affect": "reflective",
+          "reflexive_note": "Term break work on the elastic typographic paragraph styles for the signage and wayfinding completed and baked in to InDesign. So we are good to go looking upstream for fist week in January.",
+          "evidence_link": "InDesign and AppleScript",
+          "tags": "Typographic systems; wayfinding; elastic typography; design automation; production readiness",
+          "source_type": "graphic design",
+          "source_label": "Typographic styles for Biennale signage and wayfinding",
           "practice_action": "documenting",
           "outcome_type": "confidence"
         }
@@ -7901,6 +7937,50 @@
           "outcome_type": "question"
         }
       ]
+    },
+    {
+      "source": "graphic design:Typographic styles for Biennale signage and wayfinding",
+      "target": "documenting",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J126",
+          "period": "Year 2 / Term 2",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "text",
+          "affect": "reflective",
+          "reflexive_note": "Term break work on the elastic typographic paragraph styles for the signage and wayfinding completed and baked in to InDesign. So we are good to go looking upstream for fist week in January.",
+          "evidence_link": "InDesign and AppleScript",
+          "tags": "Typographic systems; wayfinding; elastic typography; design automation; production readiness",
+          "source_type": "graphic design",
+          "source_label": "Typographic styles for Biennale signage and wayfinding",
+          "practice_action": "documenting",
+          "outcome_type": "confidence"
+        }
+      ]
+    },
+    {
+      "source": "graphic design:Touch Design video art for Biennale exhibit",
+      "target": "reframing",
+      "value": 1,
+      "events": [
+        {
+          "id": "Y1-J127",
+          "period": "Year 2 / Term 3",
+          "series": "journal",
+          "theme": "graphic design",
+          "medium": "presentation",
+          "affect": "excited",
+          "reflexive_note": "Extraordinary what one can do with Chat GPT, AppleScript and TouchDesigner python Textportwith my  graphic design gestalt engine. A 60 second video artwork that looks stunning built from scratch in three hours.",
+          "evidence_link": "TouchDesigner and AppleScript",
+          "tags": "Generative design; computational creativity; motion graphics; human�AI collaboration; experimental video art",
+          "source_type": "graphic design",
+          "source_label": "Touch Design video art for Biennale exhibit",
+          "practice_action": "reframing",
+          "outcome_type": "insight"
+        }
+      ]
     }
   ],
   "filters": {
@@ -7908,7 +7988,9 @@
       "Year 1 / Term 1",
       "Year 1 / Term 2",
       "Year 1 / Term 3",
-      "Year 2 / Term 1"
+      "Year 2 / Term 1",
+      "Year 2 / Term 2",
+      "Year 2 / Term 3"
     ],
     "series": [
       "journal",
@@ -10815,6 +10897,36 @@
       "source_label": "Biennale exhibit wireframe in After Effects",
       "practice_action": "prototyping",
       "outcome_type": "question"
+    },
+    {
+      "id": "Y1-J126",
+      "period": "Year 2 / Term 2",
+      "series": "journal",
+      "theme": "graphic design",
+      "medium": "text",
+      "affect": "reflective",
+      "reflexive_note": "Term break work on the elastic typographic paragraph styles for the signage and wayfinding completed and baked in to InDesign. So we are good to go looking upstream for fist week in January.",
+      "evidence_link": "InDesign and AppleScript",
+      "tags": "Typographic systems; wayfinding; elastic typography; design automation; production readiness",
+      "source_type": "graphic design",
+      "source_label": "Typographic styles for Biennale signage and wayfinding",
+      "practice_action": "documenting",
+      "outcome_type": "confidence"
+    },
+    {
+      "id": "Y1-J127",
+      "period": "Year 2 / Term 3",
+      "series": "journal",
+      "theme": "graphic design",
+      "medium": "presentation",
+      "affect": "excited",
+      "reflexive_note": "Extraordinary what one can do with Chat GPT, AppleScript and TouchDesigner python Textportwith my  graphic design gestalt engine. A 60 second video artwork that looks stunning built from scratch in three hours.",
+      "evidence_link": "TouchDesigner and AppleScript",
+      "tags": "Generative design; computational creativity; motion graphics; human�AI collaboration; experimental video art",
+      "source_type": "graphic design",
+      "source_label": "Touch Design video art for Biennale exhibit",
+      "practice_action": "reframing",
+      "outcome_type": "insight"
     }
   ],
   "lookups": [
